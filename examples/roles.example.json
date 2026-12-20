@@ -1,0 +1,15 @@
+{
+  "coder": {
+    "harness": "codex",
+    "model": "CODER_MODEL",
+    "effort": "low"
+  },
+  "reviewer": {
+    "harness": "antigravity",
+    "model": "REVIEWER_MODEL",
+    "effort": "medium"
+  },
+  "review_limit": 5,
+  "status_path": "csv-progress.md",
+  "invocation_timeout": null
+}
